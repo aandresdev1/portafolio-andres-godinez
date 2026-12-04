@@ -337,3 +337,6 @@ textarea.field { height: auto; padding: 14px 16px; line-height: 1.5; resize: ver
 .buy-bundle { margin: 0 0 16px; font-size: 14px; color: var(--muted); }
 .buy-bundle .link { color: var(--fg); text-decoration: underline; text-underline-offset: 3px; }
 .buy-note strong { color: var(--fg); }
+.rs-md figure { margin: 18px 0 22px; }
+.rs-md figure img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--border); }
+.rs-md figcaption { margin-top: 8px; font-size: 13px; color: var(--muted); text-align: center; }
