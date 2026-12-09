@@ -11,5 +11,16 @@
       "destination": "/proyectos/buqia",
       "permanent": true
     }
+  ],
+  "headers": [
+    {
+      "source": "/form-info/web",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
   ]
 }
