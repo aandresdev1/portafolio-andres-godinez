@@ -176,6 +176,7 @@ Textos cortos (máximo 8 palabras por pantalla) y deja márgenes arriba y abajo 
       if (!RE.test(email)) { err.textContent = 'Ese correo no parece válido.'; err.hidden = false; return; }
       try { localStorage.setItem(KEY, '1'); localStorage.setItem('andres_recursos_email', email); } catch (x) {}
       try { fetch('https://primary-production-b62f1.up.railway.app/webhook/newsletter-notion', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: email, slug: gate.dataset.slug || '' }), keepalive: true }).catch(function () {}); } catch (x) {}
+      try { fetch('/api/subscribe', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: email, slug: gate.dataset.slug || '' }), keepalive: true }).catch(function () {}); } catch (x) {}
       gate.hidden = true; content.hidden = false;
     }
     document.getElementById('gate-form').addEventListener('submit', submit);
