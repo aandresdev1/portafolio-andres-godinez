@@ -10,6 +10,11 @@
       "source": "/proyectos/buqia-app",
       "destination": "/proyectos/buqia",
       "permanent": true
+    },
+    {
+      "source": "/recursos/pagina-web-con-claude",
+      "destination": "/recursos/web-claude",
+      "permanent": true
     }
   ],
   "headers": [
